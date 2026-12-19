@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caisse de boutique</title>
+<meta name="theme-color" content="#0b5d46">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Caisse</h1>
+  <p id="maj" hidden>Nouvelle version disponible <button id="reload">Mettre à jour</button></p>
+</header>
+<main id="vue"></main>
+<nav id="onglets">
+  <button data-vue="caisse" class="on">Caisse</button>
+  <button data-vue="stock">Stock</button>
+  <button data-vue="ventes">Ventes</button>
+  <button data-vue="stats">Stats</button>
+  <button data-vue="donnees">Données</button>
+</nav>
+<dialog id="ticket"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

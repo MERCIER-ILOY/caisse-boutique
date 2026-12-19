@@ -1,0 +1,6 @@
+{
+  "name": "caisse-boutique",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "test": "node --test tests/regles.test.js", "start": "npx serve ." }
+}
